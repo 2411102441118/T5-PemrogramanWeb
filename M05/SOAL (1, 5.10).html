@@ -1,0 +1,29 @@
+<html>
+    <head>
+        <title>Seleksi If-Else</title>
+    </head>
+    <body>
+        <script type="text/javascript">
+            var nilai = prompt("Nilai (0-100): ", 0);
+            var hasil = "";
+            if (nilai >= 80)
+                hasil = "Huruf: A, Keterangan: Lulus";
+            else if (nilai >= 75)
+                hasil = "Huruf: AB, Keterangan: Lulus"
+            else if (nilai >= 70)
+                hasil = "Huruf: B, Keterangan: Lulus"
+            else if (nilai >= 65)
+                hasil = "Huruf: BC, Keterangan: Lulus"
+            else if (nilai >= 60)
+                hasil = "Huruf: C, Keterangan: Lulus"
+            else if (nilai >= 50)
+                hasil = "Huruf: D, Keterangan: Tidak Lulus"
+            else
+                hasil = "Huruf: E, Keterangan: Tidak Lulus";
+            
+            document.write("Nilai Anda : " + nilai);
+            document.write("<br/>");
+            document.write("Anda " + hasil);
+        </script>
+    </body>
+</html>
